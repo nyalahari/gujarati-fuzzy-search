@@ -1,0 +1,78 @@
+# Spellings listed as typos in spec section 7 (left column) that must NOT be
+# in the sample demonstration vocabulary, so the spec's examples behave as
+# documented (e.g. દિન -> also searches દીન).
+# Class 9 real-word homophones (ફલ, બાર, ચોકરો, પુર, ...) are deliberately
+# NOT excluded: valid words must never be auto-corrected (spec 3 & 6.4.1).
+
+# Class 1: short/long matra
+દિન
+મિઠું
+લિલો
+સિખ
+તિર
+ઘિ
+દુધ
+ફુલ
+સુરજ
+તુટે
+બુટ
+હેયું
+ગોરવ
+ઓષધ
+પુજા
+# Class 2: sibilant swap
+શપનું
+શારું
+સાંતિ
+સક્તિ
+સિક્ષક
+વિશેશ
+ઋસિ
+# Class 3: dental <-> retroflex (ફલ is a valid homophone, kept)
+પાની
+વાની
+કોન
+કમલ
+બલ
+મૂલ
+પીલું
+માત
+દાયરી
+# Class 4: aspiration swap (બાર, ચોકરો are valid homophones, kept)
+કૂબ
+ગર
+ગાસ
+દર્મ
+પૂલ
+પળ
+બૂખ
+બાલું
+જાડ
+જરણું
+ડોલ
+ડાંક
+# Class 5: anusvara
+હુ
+છુ
+મજામા
+મન્દિર
+અગ
+સગ
+ચદ્ર
+# Class 6: virama / conjunct
+સવાગત
+પકાશ
+પરેમ
+ગરામ
+પિતુ
+માતુ
+વુક્ષ
+ઈરસ્યા
+કસમા
+લકસ
+શિકક
+જનાન
+# Class 7: extra/missing schwa
+ઘરા
+કામા
+પૂરા
