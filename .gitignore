@@ -1,0 +1,16 @@
+# Local Python environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Generated index and local-only logs (rebuilt with build_index.py)
+data/index.sqlite
+data/index.sqlite-wal
+data/index.sqlite-shm
+data/logs/
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+*.swp
